@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How a Barcode Reads</title>
+<meta name="description" content="Fifty-nine black and white stripes, eleven digits and one lie detector. Make one, scan it, then try to break it.">
+<meta property="og:title" content="How a Barcode Reads">
+<meta property="og:description" content="Fifty-nine black and white stripes, eleven digits and one lie detector. Make one, scan it, then try to break it.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/how-barcodes-read/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/how-barcodes-read/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="t"><div id="bg"></div><div><h1>Read the white parts</h1><p>A scanner does not see lines. It sees light coming back, then not coming back, then coming back. Drag the laser across.</p></div></div><section><h2>Type eleven digits</h2><p>Any eleven. The computer adds a twelfth, and that one is the clever bit.</p><input type="text" id="n" maxlength="11" inputmode="numeric" value="03600029145" aria-label="Eleven digits"><div id="bc"></div><p id="ck" aria-live="polite" style="margin-top:14px"></p><div id="ct" style="overflow:auto"></div></section><section class="k"><h2>Seven little tiles</h2><p>Each digit is seven tiles wide, and always has exactly two bars and two gaps. Tap a digit to see its tiles. On the left half of the code the pattern starts white. On the right half the same pattern is flipped, black for white. That is how a scanner knows if it is reading upside down.</p><div class="b" id="ds"></div><div id="dc"></div></section><section class="r"><h2>Now ruin it</h2><p>Drag over the code to scratch it, then scan. A scanner sweeps many lines at different heights, so one good strip is enough.</p><div id="sg" style="touch-action:none"></div><div class="b"><button id="sc">Scan</button><button id="sw">Swap two digits</button><button id="cl">Clean it up</button></div><p id="vd" aria-live="polite"></p></section><section><h2>Four lines in the sand</h2><p>In 1949 Norman Woodland was sitting on a beach in Florida, thinking about Morse code. He pushed four fingers into the sand and pulled them toward him. The dots and dashes stretched into thin and thick lines. He and his friend Bernard Silver patented the idea in 1952, drawn as a bullseye of rings.</p><p>It was twenty years too early. There were no cheap lasers and no small computers. In the early 1970s American grocers picked a common design, and an IBM team led by George Laurer turned the rings back into straight lines, because rings smeared in the printing press.</p><p>On 26 June 1974, in a supermarket in Troy, Ohio, a cashier scanned a ten-pack of chewing gum. It cost 67 cents. It was the first.</p></section>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
